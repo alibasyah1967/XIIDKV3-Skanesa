@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Susunan Organisasi & Panduan XII DKV 3</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome untuk Ikon Media Sosial -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="header-container">
+    <div class="wali-kelas-card">
+        <!-- Foto Wali Kelas (Persegi Panjang Melengkung) -->
+        <img src="aset/walikelas.jpeg" alt="Foto Wali Kelas" class="foto-wali">
+        
+        <!-- Wadah Info Nama & Medsos -->
+        <div class="wali-info-container">
+            <div class="wali-info">
+                <span class="role-title">WALI KELAS</span>
+                <span class="nama-wali">Ali Basyah, ST., M.Pd</span>
+            </div>
+            
+            <!-- Link Sosial Media Interaktif -->
+            <div class="wali-medsos">
+                <a href="https://www.facebook.com/ali.basyah/" target="_blank" title="Facebook" class="medsos-icon fb">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/alibasyah_mm/" target="_blank" title="Instagram" class="medsos-icon ig">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://x.com/BasyahMm" target="_blank" title="X (Twitter)" class="medsos-icon x-twitter">
+                    <i class="fab fa-x-twitter"></i>
+                </a>
+                <a href="https://www.youtube.com/@alibasyah3795" target="_blank" title="YouTube" class="medsos-icon yt">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/ali-basyah-126b00140/" target="_blank" title="LinkedIn" class="medsos-icon li">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://scholar.google.co.id/citations?hl=id&user=H4h0vRUAAAAJ" target="_blank" title="Google Scholar" class="medsos-icon scholar">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </a>
+                <a href="https://www.tiktok.com/@alibasyah20?lang=en" target="_blank" title="TikTok" class="medsos-icon tt">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="https://pinterest.com/username-anda" target="_blank" title="Pinterest" class="medsos-icon pin">
+                    <i class="fab fa-pinterest-p"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="banner-title">
+        <span class="sub-title">DASHBOARD UTAMA KELAS</span>
+        <h1>SUSUNAN ORGANISASI DAN PANDUAN XII DKV 3</h1>
+        <h3>Masa Bakti 2026/2027</h3>
+    </div>
+
+    <div class="logo-sekolah-container">
+        <img src="aset/logo-sekolah.png" alt="Logo Sekolah" class="logo-sekolah">
+    </div>
+</div>
+
+    <!-- KONTROL UTAMA: NAVIGASI TAB & SEARCH BAR -->
+    <main class="main-content">
+        <div class="navigation-bar">
+            <div class="navigation-container">
+                <button class="tab-btn aktif" onclick="gantiTab('siswa', event)">Daftar Siswa</button>
+                <button class="tab-btn" onclick="gantiTab('guru', event)">Daftar Guru / Manajemen</button>
+                
+                <!-- DROPDOWN INFORMASI AKADEMIK & PKL -->
+                <div class="dropdown">
+                    <button class="tab-btn dropdown-toggle" onclick="toggleDropdown(event)">
+                        Informasi Akademik & PKL ▾
+                    </button>
+                    <div class="dropdown-content" id="myDropdown">
+                        <a href="#" onclick="pilihMenuDropdown('piket', event)">Jadwal Piket</a>
+                        <a href="#" onclick="pilihMenuDropdown('pelajaran', event)">Jadwal Pelajaran</a>
+                        <a href="#" onclick="pilihMenuDropdown('pkl-pembimbing', event)">Kelompok PKL & Pembimbing</a>
+                    </div>
+                </div>
+                
+                <button class="tab-btn" onclick="gantiTab('wali', event)">Daftar Wali Murid 🔒</button>
+            </div>
+
+            <div class="search-container">
+                <input type="text" id="inputCari" onkeyup="fungsiCari()" placeholder="Cari nama siswa, wali murid, atau lokasi PKL...">
+            </div>
+        </div>
+
+        <!-- TAB 1: DAFTAR SISWA -->
+        <section id="tab-siswa" class="konten-section">
+            <h2 class="section-title">👥 Daftar Siswa & Pengurus Kelas</h2>
+            <div id="container-siswa" class="grid-container">
+                <!-- Diisi otomatis oleh JavaScript -->
+            </div>
+        </section>
+
+        <!-- TAB 2: DAFTAR GURU / MANAJEMEN -->
+        <section id="tab-guru" class="konten-section sembunyi">
+            <h2 class="section-title">👨‍🏫 Struktur Manajemen & Guru Pengajar</h2>
+            <div id="container-guru" class="grid-container">
+                <!-- Diisi otomatis oleh JavaScript -->
+            </div>
+        </section>
+
+        <!-- TAB DROPDOWN A: JADWAL PIKET -->
+        <section id="tab-piket" class="konten-section sembunyi">
+            <h2 class="section-title">🗓️ Jadwal Piket Harian Kelas XII DKV 3</h2>
+            <div id="container-piket" class="grid-piket">
+                <!-- Diisi otomatis oleh JavaScript -->
+            </div>
+        </section>
+
+        <!-- TAB DROPDOWN B: JADWAL PELAJARAN -->
+        <section id="tab-pelajaran" class="konten-section sembunyi">
+            <h2 class="section-title">📚 Jadwal Pelajaran Kelas XII DKV 3</h2>
+            <div class="tabel-container-scroll">
+                <table class="tabel-akademik">
+                    <thead>
+                        <tr>
+                            <th>Hari</th>
+                            <th>Jam Ke</th>
+                            <th>Ruang</th>
+                            <th>Time</th>
+                            <th>Mata Pelajaran</th>
+                            <th>Guru Pengajar</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="5" class="hari-kolom"><strong>Senin</strong></td>
+                            <td>0</td>
+                            <td>Lapangan Upacara</td>
+                            <td>06.45 - 07.30</td>
+                            <td>Upacara</td>
+                            <td>Kesiswaan</td>
+                        </tr>
+                         <tr>
+                            <td>1 - 2</td>
+                            <td>G13</td>
+                            <td>07.30 - 08.50</td>
+                            <td>BP/BK</td>
+                            <td>Dwi Endang Retnawati, S.Psi</td>
+                        </tr>
+                        <tr>
+                            <td>3 - 4</td>
+                            <td>G13</td>
+                            <td>08.50-09.30 Break 09.50-10.30 </td>
+                            <td>Bahasa Daerah</td>
+                            <td>Adhang Permana, S.Pd.</td>
+                        </tr>
+                        <tr>
+                            <td>5 - 7</td>
+                            <td>G14</td>
+                            <td>10.30-11.50 Break 12.35-13.15</td>
+                            <td>Matematika</td>
+                            <td>Masruchin Riyadil Jinan, S.Pd</td>
+                        </tr>
+                        <tr>
+                            <td>8 - 10</td>
+                            <td>G14</td>
+                            <td>13.15 - 15.15</td>
+                            <td>PAI</td>
+                            <td>Sutrisno, S.Ag</td>
+                        </tr>
+                        <tr class="separator">
+                            <td rowspan="3" class="hari-kolom"><strong>Selasa</strong></td>
+                            <td>1 - 4</td>
+                            <td>COC</td>
+                            <td>06.45 - 09.30</td>
+                            <td>Produktif DKV</td>
+                            <td>Hasan Ismail, S.Kom</td>
+                        </tr>
+                        <tr>
+                            <td>5 - 8</td>
+                            <td>COC</td>
+                            <td>10.00-12.00 Break 13.00-13.40</td>
+                            <td>Produktif DKV</td>
+                            <td>Hasan Ismail, S.Kom</td>
+                        </tr>
+                        <tr>
+                            <td>9 - 10</td>
+                            <td>COC</td>
+                            <td>13.40 - 15.00</td>
+                            <td>Bahasa Inggris</td>
+                            <td>Heru Susanto, S.Pd</td>
+                        </tr>
+                        <tr class="separator">
+                            <td rowspan="3" class="hari-kolom"><strong>Rabu</strong></td>
+                            <td>1 - 4</td>
+                            <td>F22</td>
+                            <td>06.45 - 09.30</td>
+                            <td>Produktif DKV</td>
+                            <td>Vera Kusumaningrum, S.Kom</td>
+                        </tr>
+                        <tr>
+                            <td>5 - 8</td>
+                            <td>CSA1</td>
+                            <td>10.00-12.00 Break 13.00-13.40</td>
+                            <td>Produktif DKV</td>
+                            <td>Ali Hamzah, S.Kom</td>
+                        </tr>
+                        <tr>
+                            <td>9 - 10</td>
+                            <td>CSA1</td>
+                            <td>13.40 - 15.00</td>
+                            <td>Bahasa Inggris</td>
+                            <td>Heru Susanto, S.Pd</td>
+                        </tr>
+                        <tr class="separator">
+                            <td rowspan="3" class="hari-kolom"><strong>Kamis</strong></td>
+                            <td>1 - 4</td>
+                            <td>COC</td>
+                            <td>06.45 - 09.30</td>
+                            <td>Mapel Pilihan DKV</td>
+                            <td>Fatur Rohman, S.I.Kom</td>
+                        </tr>
+                        <tr>
+                            <td>5 - 8</td>
+                            <td>COC</td>
+                            <td>10.00 - 12.00</td>
+                            <td>Produktif DKV</td>
+                            <td>Fatur Rohman, S.I.Kom</td>
+                        </tr>
+                        <tr>
+                            <td>9 - 10</td>
+                            <td>G14</td>
+                            <td>13.00 - 15.00</td>
+                            <td>Bahasa Indonesia</td>
+                            <td>Erna Puji Astutik, S.Pd., M.Pd</td>
+                        </tr>
+                        <tr class="separator">
+                            <td rowspan="3" class="hari-kolom"><strong>Jumat</strong></td>
+                            <td>1 - 5</td>
+                            <td>CSA1</td>
+                            <td>06.45-09.30 Break 10.00-10.40</td>
+                            <td>Projek Kreatif Kewirausahaan</td>
+                            <td>Ali Basyah, ST., M.Pd</td>
+                        </tr>
+                        <tr>
+                            <td>6 - 8</td>
+                            <td>CSA1</td>
+                            <td>10.40-11.20 Break 12.50-14.05</td>
+                            <td>Produktif DKV</td>
+                            <td>Ali Basyah, ST., M.Pd</td>
+                        </tr>
+                        <tr>
+                            <td>9 - 10</td>
+                            <td>CSA1</td>
+                            <td>14.05 - 15.15</td>
+                            <td>Pendidikan Pancasila</td>
+                            <td>Fajar Nurrochman, S.Pd</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- TAB DROPDOWN C: KELOMPOK PKL & PEMBIMBING -->
+        <section id="tab-pkl-pembimbing" class="konten-section sembunyi">
+            <h2 class="section-title">🏢 Kelompok PKL & Guru Pembimbing</h2>
+            <div class="grid-pkl">
+                <!-- Kelompok 1 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Sensatype</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: Vonny Prima A., ST</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Jl. RA Basuni 55Z, Sooko, Kab. Mojokerto</p>
+                    <ul class="pkl-anggota">
+                        <li>• MAFATICHATUS SAFINATUL JAMILAH</li>
+                        <li>• RANDY FEBRIYAND LASMONO PUTRO</li>
+                        <li>• VANES ANDREYONO</li>
+                        <li>• ZIDAN SYIHABUDDIN BISARONI</li>
+                    </ul>
+                </div>
+                <!-- Kelompok 2 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Karunia Foto</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: Lusiana I., S.Kom</span>
+                    </div>
+                    <p class="pkl-alamat">📍 JL. MAJAPAHIT NO.274 SENTANAN KOTA MOJOKERTO</p>
+                    <ul class="pkl-anggota">
+                        <li>• AFGAN GALANG TRIYANTO</li>
+                        <li>• ANNISA APRILIA PUTRI</li>
+                        <li>• EMILY APRILIANA KARTIKA AYU</li>
+                    </ul>
+                </div>
+                <!-- Kelompok 3 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>JDM</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: Nur Anil Chakimi, S.Ds</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Ds. Sidogede Perning Kec. Jetis Kab. Mojokerto</p>
+                    <ul class="pkl-anggota">
+                        <li>• ACHMAD RAFI ALUTFI ZULFIKAR</li>
+                        <li>• JIHAN IZAH NUR KUMALASARI</li>
+                        <li>• NAJAH SYARIFAH</li>
+                    </ul>
+                </div>
+                <!-- Kelompok 4 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Leo Printing</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: Ali Basyah, ST., M.Pd</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Singogalih RT 06 RW 03 Kec. Tarik Kab. Sidoarjo</p>
+                    <ul class="pkl-anggota">
+                        <li>• ANISA TRI AGUSTIN</li>
+                        <li>• NAYLA RAMADANI</li>
+                        <li>• PUTRI VELLISYA MARGARETHA</li>
+                    </ul>
+                </div>
+                <!-- Kelompok 5 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Yayasan Permata</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: Dwi Endang R., S.Psi</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Jl. Tropodo No. 847 A Meri, Magersari, Kota Mojokerto</p>
+                    <ul class="pkl-anggota">
+                        <li>• ERLYTHA CAHYA RAHMADANI</li>
+                        <li>• NABILLA FAKHRA DHIVA</li>
+                        <li>• RESKI PUTRI NINGTYAS</li>
+                        <li>• TANIA MALIKA AZZAHRO</li>
+                    </ul>
+                </div>
+                <!-- Kelompok 6 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Dee Print</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: SUTRISNO, S.Pd</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Jl. Raya Meri No.328, Mergelo, Meri, Kec. Magersari, Kota Mojokerto, Jawa Timur 61315</p>
+                    <ul class="pkl-anggota">
+                        <li>• HANIN ARUM MELATI</li>
+                        <li>• NABILA PUTRI ANGGRAINI</li>
+                        <li>• NASYWAA DZAKIYYAH ZULFAA</li>
+                    </ul>
+                </div>
+                <!-- Kelompok 7 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Pandawa Printing</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: Vera Kusumaningrum, S.Kom</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Jl. PB Sudirman No.47f, Mergelo, Jagalan, Kec. Magersari, Kota Mojokerto, Jawa Timur 61312</p>
+                    <ul class="pkl-anggota">
+                        <li>• AGITHA CHINTYA RAHIM</li>
+                        <li>• VANIA NESHA GHAISANI</li>
+                    </ul>
+                </div>
+                <!-- Kelompok 8 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Printerku</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: Vera Kusumaningrum, S.Kom</span>
+                    </div>
+                    <p class="pkl-alamat">📍 JL. RAYA JABON KAB. MOJOKERTO</p>
+                    <ul class="pkl-anggota">
+                        <li>• CITRA AYUNDA NANA DESTIANA</li>
+                    </ul>
+                </div>
+                <!-- Kelompok 9 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Humas Skanesa</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: Vera Kusumaningrum, S.Kom</span>
+                    </div>
+                    <p class="pkl-alamat">📍 JL. Raya Kedungsari, KOTA MOJOKERTO</p>
+                    <ul class="pkl-anggota">
+                        <li>• FADHILA BERLIANTI SAVITRI</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- TAB 3: DAFTAR WALI MURID -->
+        <section id="tab-wali" class="konten-section sembunyi">
+            <h2 class="section-title">🔒 Portal Komunikasi Wali Murid</h2>
+            
+            <div id="form-login-wali" class="login-box">
+                <h3>Verifikasi Akses Wali Murid</h3>
+                <p>Masukkan password kelas untuk melihat rincian kontak wali murid.</p>
+                <div class="input-group">
+                    <input type="password" id="passwordInput" placeholder="Masukkan password...">
+                    <button onclick="verifikasiPassword()">Buka Akses 🔓</button>
+                </div>
+                <p id="pesan-error" class="error-msg"></p>
+            </div>
+
+            <div id="tabel-wali-container" class="sembunyi tabel-container-scroll">
+                <table class="tabel-akademik">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Siswa</th>
+                            <th>Hubungi Siswa</th>
+                            <th>Wali Murid</th>
+                            <th>Hubungi Wali</th>
+                        </tr>
+                    </thead>
+                    <tbody id="body-tabel-wali">
+                        <!-- Diisi otomatis oleh JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL WINDOW (DETAIL SISWA) -->
+    <div id="modalDetail" class="modal">
+        <div class="modal-content">
+            <span class="tutup-btn" onclick="tutupModal()">&times;</span>
+            <div class="modal-body">
+                <div class="modal-kiri">
+                    <img id="modalFoto" src="" alt="Foto Siswa" class="foto-siswa-modal">
+                    <br>
+                    <span id="modalRole" class="status-siswa-kartu">Siswa</span>
+                </div>
+                <div class="modal-kanan">
+                    <h2 id="modalNama">Nama Lengkap</h2>
+                    <hr>
+                    <div class="detail-grid">
+                        <p><strong>NIS:</strong> <span id="modalNis">-</span></p>
+                        <p><strong>NISN:</strong> <span id="modalNisn">-</span></p>
+                        <p><strong>Gender:</strong> <span id="modalJk">-</span></p>
+                        <p><strong>Wali Murid:</strong> <span id="modalWali">-</span></p>
+                    </div>
+                    <div class="pkl-info-box">
+                        <h4>Lokasi Praktik Kerja Lapangan (PKL)</h4>
+                        <p><strong>Instansi:</strong> <span id="modalPklNama">-</span></p>
+                        <p><strong>Alamat:</strong> <span id="modalPklAlamat">-</span></p>
+                    </div>
+                    <div class="social-media-box">
+                        <h4>Sosial Media</h4>
+                        <div class="socmed-buttons">
+                            <a id="modalIG" href="#" target="_blank" class="soc-btn ig-btn">Instagram</a>
+                            <a id="modalTikTok" href="#" target="_blank" class="soc-btn tt-btn">TikTok</a>
+                            <a id="modalLinkedIn" href="#" target="_blank" class="soc-btn li-btn">LinkedIn</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-bottom">
+        <p>&copy; 2026 XII DKV 3 - SMK Negeri 1 Mojokerto. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
