@@ -44,8 +44,8 @@ body {
 }
 
 .foto-wali {
-    width: 55px;
-    height: 70px;
+    width: 65px;
+    height: 90px;
     border-radius: 6px;   
     object-fit: cover;    
     border: 2px solid #ffffff; 
@@ -129,7 +129,7 @@ body {
 }
 
 .logo-sekolah {
-    height: 70px;
+    height: 90px;
 }
 
 /* --- CONTAINER & NAVIGASI BAR --- */
@@ -692,4 +692,54 @@ body {
         flex-direction: column;
         align-items: center;
     }
+}
+.visi-misi-container {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-left: 5px solid #a80038; /* Menyesuaikan warna marun header web */
+}
+
+.sekolah-title {
+    color: #a80038;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.visi-section h3, .misi-section h3 {
+    color: #333333;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+}
+
+.visi-text {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #555555;
+    background-color: #f9f9f9;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.misi-list {
+    padding-left: 20px;
+    color: #444444;
+    line-height: 1.6;
+}
+
+.misi-list li {
+    margin-bottom: 8px;
+}
+
+.section-divider {
+    border: 0;
+    height: 1px;
+    background: #e0e0e0;
+    margin: 30px auto;
+    max-width: 900px;
 }
