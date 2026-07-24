@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
+    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Susunan Organisasi & Panduan XII DKV 3</title>
@@ -8,12 +9,13 @@
     <!-- Font Awesome untuk Ikon Media Sosial -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
 
 <div class="header-container">
     <div class="wali-kelas-card">
         <!-- Foto Wali Kelas (Persegi Panjang Melengkung) -->
-        <img src="aset/walikelas.jpeg" alt="Foto Wali Kelas" class="foto-wali">
+        <img src="aset/teacher/walikelas.jpeg" alt="Foto Wali Kelas" class="foto-wali">
         
         <!-- Wadah Info Nama & Medsos -->
         <div class="wali-info-container">
@@ -57,9 +59,11 @@
         <h1>SMK NEGERI 1 MOJOKERTO</h1>
         <h3>Tahun Pelajaran 2026/2027</h3>
     </div>
-
+    <div class="logo-dkv-container">
+        <img src="aset/gambar/dkv-removebg-preview.png" alt="Logo DKV" class="logo-dkv">
+    </div>
     <div class="logo-sekolah-container">
-        <img src="aset/logo-sekolah.png" alt="Logo Sekolah" class="logo-sekolah">
+        <img src="aset/gambar/logo-sekolah.png" alt="Logo Sekolah" class="logo-sekolah">
     </div>
 </div>
 
@@ -93,11 +97,19 @@
 
         <!-- TAB 1: DAFTAR SISWA -->
         <section id="tab-siswa" class="konten-section">
+            <!-- TOMBOL UNDUH EXCEL SISWA -->
+        <div class="action-bar">
+            <button class="btn-excel" onclick="unduhDataExcel()">
+                <i class="fa-solid fa-download"></i> Unduh Data Siswa (Excel)
+            </button>
+        </div>
             <h2 class="section-title">👥 Daftar Siswa & Pengurus Kelas</h2>
             <div id="container-siswa" class="grid-container">
                 <!-- Diisi otomatis oleh JavaScript -->
             </div>
         </section>
+
+ 
 
         <!-- TAB 2: DAFTAR GURU / MANAJEMEN -->
 
@@ -459,6 +471,7 @@
                         <li>• VANIA NESHA GHAISANI</li>
                     </ul>
                 </div>
+
                <!-- Kelompok 13 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
@@ -478,12 +491,125 @@
                         <h3>Humas Skanesa</h3>
                         <span class="pembimbing-tag">👤 Pembimbing: Hasan Ismail, S.Kom</span>
                     </div>
-                    <p class="pkl-alamat">📍 JL. Raya Kedungsari, Kota Mojokerto</p>
+                    <p class="pkl-alamat">📍 Jl. Raya Kedungsari, Kota Mojokerto</p>
                     <ul class="pkl-anggota">
                         <li>• FADHILA BERLIANTI SAVITRI</li>
                     </ul>
                 </div>
-            </div>
+
+              <!-- Kelompok 14 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Colis Print</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: Ali Basyah, ST., M.Pd</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Griya Permata Meri A.6 - 27, Kota Mojokerto</p>
+                    <ul class="pkl-anggota">
+                        <li>• BUNGA ANGGRAINI - XII DKV 1</li>
+                        <li>• IKA PUTRI RAHMADANTY - XII DKV 1</li>
+                        <li>• TIRZA MERRY ANDREA - XII DKV 1</li>                      
+                    </ul>
+                </div>
+
+                <!-- Kelompok 15 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Diskominfo Kabupaten</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: Ali Basyah, ST., M.Pd</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Jl. Kyai H. Hasyim Ashari No 12 Kota Mojokerto</p>
+                    <ul class="pkl-anggota">
+                        <li>• ARJU ROHMATA MAULANA - XII DKV 2</li>
+                        <li>• ERVIN DHARMA TRI PUTRA - XII DKV 2</li>
+                        <li>• IBRA WAHYU LESMANA - XII DKV 2</li> 
+                        <li>• IFELIAN ANDITA RIZQULLAH - XII DKV 2</li> 
+                        <li>• NADYA MAITHA MAHARANI - XII DKV 2</li> 
+                    </ul>
+                </div>
+
+                <!-- Kelompok 16 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Radar Mojokerto</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: Ali Basyah, ST., M.Pd</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Jl. RA. Basuni No. 25, Japan, Sooko, Kab. Mojokerto</p>
+                    <ul class="pkl-anggota">
+                        <li>• ANGGUN AULIA PUSPITA - XII DKV 1</li>
+                        <li>• AUREL AZAZULFA VERNANDA PUTRI - XII DKV 1</li>
+                        <li>• KEYSHA AURELIA ARDINI SAID - XII DKV 1</li> 
+                    </ul>
+                </div>
+
+               <!-- Kelompok 17 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Ahsana Regency</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: -</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Jl. Raya Raya Pasinan No. 140 Pasinan, Jabon, Kec. Mojoanyar Kab. Mojokerto 31364</p>
+                    <ul class="pkl-anggota">
+                        <li>• SAVIRA AYU NUR AZIZAH - XII DKV 2</li>
+                        <li>• SULISTIYO NINGSIH - XII DKV 2</li>
+                    </ul>
+                </div>
+
+               <!-- Kelompok 18 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Casalamia Studio</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: -</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Desa Mojoranu RT 05 RW 01 Kec. Sooko Kab. Mojokerto</p>
+                    <ul class="pkl-anggota">
+                        <li>• NEYLA SYAFA KIARA - XII DKV 2</li>
+                        <li>• OKTAVIA PUTRI AURORA - XII DKV 2</li>
+                    </ul>
+                </div>
+
+              <!-- Kelompok 19 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Dinas Pendidikan Kota Mojokerto</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: -</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Jl. Benteng Pancasila No. 244 Magersari Kota Mojokerto</p>
+                    <ul class="pkl-anggota">
+                        <li>• RAUDYA AZ ZAHRA MAULANIA - XII DKV 2</li>
+                        <li>• SELVIA RAHMAWATI - XII DKV 2</li>
+                    </ul>
+                </div>
+
+                <!-- Kelompok 20 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Diskominfo Kota Mojokerto</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: - </span>
+                    </div>
+                    <p class="pkl-alamat">📍 Jl. Gajah Mada No. 149 Kota Mojokerto</p>
+                    <ul class="pkl-anggota">
+                        <li>• ANGELA DEWI PRASASTI - XII DKV 1</li>
+                        <li>• FAIZ AIDHIN AKHBAR - XII DKV 1</li>
+                        <li>• KEVIN ALFARIZI - XII DKV 1</li> 
+                        <li>• CIKA AZ AZHARAH - XII DKV 1</li>
+                        <li>• FAIZZAH TRIANAYA PUTRI - XII DKV 1</li>
+                        <li>• YULIANA DEWI - XII DKV 1</li> 
+                    </ul>
+                </div>
+
+              <!-- Kelompok 21 -->
+                <div class="kartu-pkl">
+                    <div class="pkl-header">
+                        <h3>Energi Agro</h3>
+                        <span class="pembimbing-tag">👤 Pembimbing: -</span>
+                    </div>
+                    <p class="pkl-alamat">📍 Jl. Raya Gempolkerep Kec. Gedeg Kab. Mojokerto</p>
+                    <ul class="pkl-anggota">
+                        <li>• TIARA NUR FITRIANA - XII DKV 2</li>
+                        <li>• FITRI ALIFIA RIFATUS SOLIKHAH - XII DKV 2</li>
+                    </ul>
+                </div>
+
 
         </section>
 
@@ -507,6 +633,7 @@
                         <tr>
                             <th>No</th>
                             <th>Nama Siswa</th>
+                            <th>Tempat, Tgl Lahir</th>
                             <th>Hubungi Siswa</th>
                             <th>Wali Murid</th>
                             <th>Hubungi Wali</th>
@@ -561,7 +688,7 @@
     <footer class="footer-bottom">
         <p>&copy; 2026 XII DKV 3 - SMK Negeri 1 Mojokerto. All Rights Reserved.</p>
     </footer>
-
+    <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
