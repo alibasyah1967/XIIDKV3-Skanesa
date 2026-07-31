@@ -1,6 +1,6 @@
 // DATA MASTER: 35 SISWA KELAS XII DKV 3
 const DATA_SISWA = [
-    { no: 1, nis: "9828/0208.111", nisn: "0076428939", jk: "L", nama: "ACHMAD RAFI ALUTFI ZULFIKAR", ttl: "Mojokerto, 12 Januari 2008", wali: "Nur Hamidah", foto: "aset/siswa-xiidkv3/Achmad.png", jabatan: "Siswa", ig: "https://www.instagram.com/achmdrafi__?igsh=MTI4NWJzMmlsNmEyeA=", tiktok: "https://www.tiktok.com/@achmdrafi_?_r=1&_t=ZS-989pQmfYs6y", linkedin: "https://www.linkedin.com/in/achmad-rafi-907027423?utm_source=share_via&utm_content=profile&utm_medium=member_android", wa_siswa: "6281233586545", wa_wali: "628135757326", pkl_nama: "JDM", pkl_alamat: "Ds. Sidogede Perning Kec. Jetis Kab. Mojokerto", maps_rumah: "https://maps.app.goo.gl/zZsTkjyz79CCoogq7" },
+      { no: 1, nis: "9828/0208.111", nisn: "0076428939", jk: "L", nama: "ACHMAD RAFI ALUTFI ZULFIKAR", ttl: "Mojokerto, 22 Desember 2007", wali: "Nur Hamidah", foto: "aset/siswa-xiidkv3/Achmad.png", jabatan: "Siswa", ig: "https://www.instagram.com/achmdrafi__?igsh=MTI4NWJzMmlsNmEyeA=", tiktok: "https://www.tiktok.com/@achmdrafi_?_r=1&_t=ZS-989pQmfYs6y", linkedin: "https://www.linkedin.com/in/achmad-rafi-907027423?utm_source=share_via&utm_content=profile&utm_medium=member_android", wa_siswa: "6281233586545", wa_wali: "628135757326", pkl_nama: "JDM", pkl_alamat: "Ds. Sidogede Perning Kec. Jetis Kab. Mojokerto", maps_rumah: "https://maps.app.goo.gl/zZsTkjyz79CCoogq7" },
 
 {
     no: 2,
@@ -8,7 +8,7 @@ const DATA_SISWA = [
     nisn: "3081482751",
     jk: "L",
     nama: "AFGAN GALANG TRIYANTO",
-    ttl: "-",
+    ttl: "Mojokerto, 13 Mei 2008",
     wali: "EDIYANTO",
     foto: "aset/siswa-xiidkv3/Afgan.jpg",
     jabatan: "Siswa",
@@ -28,7 +28,7 @@ const DATA_SISWA = [
     nisn: "3092834778",
     jk: "P",
     nama: "AGITHA CHINTYA RAHIM",
-    ttl: "-",
+    ttl: "Mojokerto, 10 Februari 2009",
     wali: "Mei Winarti",
     foto: "aset/siswa-xiidkv3/Agitha.png",
     jabatan: "Bendahara 2",
@@ -48,7 +48,7 @@ const DATA_SISWA = [
     nisn: "0089323934",
     jk: "P",
     nama: "ANISA TRI AGUSTIN",
-    ttl: "",
+    ttl: "Sidoarjo, 24 Agustus 2008",
     wali: "KASROTIN",
     foto: "aset/siswa-xiidkv3/Anisa.jpg",
     jabatan: "Siswa",
@@ -59,7 +59,7 @@ const DATA_SISWA = [
     wa_wali: "6283875740929",
     pkl_nama: "Leo Printing",
     pkl_alamat: "Singogalih RT 06 RW 03 Kec. Tarik Kab. Sidoarjo",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/x7vJ1gm7QdkZz3M87"
 },
 
 {
@@ -68,7 +68,7 @@ const DATA_SISWA = [
     nisn: "3095719102",
     jk: "P",
     nama: "ANNISA APRILIA PUTRI",
-    ttl: "",
+    ttl: "Mojokerto, 22 April 2009",
     wali: "Siti Djamilah",
     foto: "aset/siswa-xiidkv3/Annisa.jpg",
     jabatan: "Siswa",
@@ -88,7 +88,7 @@ const DATA_SISWA = [
     nisn: "0081300488",
     jk: "P",
     nama: "CITRA AYUNDA NANA DESTIANA",
-    ttl: "",
+    ttl: "Tulungagung, 27 Desember 2008",
     wali: "Sunarsih",
     foto: "aset/siswa-xiidkv3/Citra.jpg",
     jabatan: "Siswa",
@@ -108,7 +108,7 @@ const DATA_SISWA = [
     nisn: "0084040700",
     jk: "P",
     nama: "DESINTA KURNIA PUTRI",
-    ttl: "",
+    ttl: "Sidoarjo, 21 Desember 2008",
     wali: "SUNTORO",
     foto: "aset/siswa-xiidkv3/Desinta.jpeg",
     jabatan: "Siswa",
@@ -119,7 +119,7 @@ const DATA_SISWA = [
     wa_wali: "6285746024572",
     pkl_nama: "Sinar Sulung Paperpen",
     pkl_alamat: "Jl. Raya Kedungsari, Kota Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/V3DFYfkoiFGoDFEg8"
 },
 
 {
@@ -128,7 +128,7 @@ const DATA_SISWA = [
     nisn: "0086100166",
     jk: "P",
     nama: "EMILY APRILIANA KARTIKA AYU",
-    ttl: "",
+    ttl: "Sidoarjo, 21 April 2008",
     wali: "RATNA AYU",
     foto: "aset/siswa-xiidkv3/em.jpg",
     jabatan: "Bendahara 1",
@@ -148,13 +148,13 @@ const DATA_SISWA = [
     nisn: "0087160459",
     jk: "P",
     nama: "ERLYTHA CAHYA RAHMADANI",
-    ttl: "",
+    ttl: "Mojokerto, 15 September 2008",
     wali: "SUSAN",
     foto: "aset/siswa-xiidkv3/Erlytha.jpg",
     jabatan: "Sekretaris 2",
-    ig: "-",
-    tiktok: "-",
-    linkedin: "-",
+    ig: "https://www.instagram.com/erlythachya?igsh=NjBieXVoZHp4dzUx",
+    tiktok: "https://www.tiktok.com/@lycntynn?_r=1&_t=ZS-98Ht6wgAfp7",
+    linkedin: "https://www.linkedin.com/in/erlytha-chyaa-0b8913426?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     wa_siswa: "6289514505542",
     wa_wali: "6281217226482",
     pkl_nama: "Yayasan Permata",
@@ -187,18 +187,18 @@ const DATA_SISWA = [
     nisn: "0096475264",
     jk: "P",
     nama: "FARINSHA JAFNA SELYA PUTRI",
-    ttl: "",
+    ttl: "Sidoarjo, 14 Juli 2009",
     wali: "Reni Fatmawati",
     foto: "aset/siswa-xiidkv3/Farinsha.jpg",
     jabatan: "Siswa",
-    ig: "-",
-    tiktok: "-",
-    linkedin: "-",
+    ig: "https://www.instagram.com/farnshaa?igsh=MWh4Z3Q5ZW0zb3NkcQ%3D%3D&utm_source=qr",
+    tiktok: "https://www.tiktok.com/@farnshaaselya?_r=1&_t=ZS-98Hxl5NfNrQ",
+    linkedin: "https://www.linkedin.com/in/farinsha-jafna-selya-putri-788647424?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
     wa_siswa: "6287894048764",
     wa_wali: "6287762752675",
     pkl_nama: "Kano Printing",
     pkl_alamat: "Jl. Pemuda Kota Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/LEdJwUnSqTrPxr399"
 },
 
 {
@@ -207,7 +207,7 @@ const DATA_SISWA = [
     nisn: "0099219049",
     jk: "P",
     nama: "HANIN ARUM MELATI",
-    ttl: "",
+    ttl: "Sidoarjo, 20 April 2009",
     wali: "Anik Indahwati",
     foto: "aset/siswa-xiidkv3/Hanin.jpg",
     jabatan: "Siswa",
@@ -227,7 +227,7 @@ const DATA_SISWA = [
     nisn: "3091699791",
     jk: "P",
     nama: "JIHAN IZAH NUR KUMALASARI",
-    ttl: "",
+    ttl: "Mojokerto, 1 Februari 2009",
     wali: "WIRANTI",
     foto: "aset/siswa-xiidkv3/Jihan.png",
     jabatan: "Siswa",
@@ -238,7 +238,7 @@ const DATA_SISWA = [
     wa_wali: "62881026571510",
     pkl_nama: "JDM",
     pkl_alamat: "Ds. Sidogede Perning Kec. Jetis Kab. Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/hnRuqJYgjMf6EpYs7"
 },
 
 {
@@ -247,7 +247,7 @@ const DATA_SISWA = [
     nisn: "0088760642",
     jk: "P",
     nama: "KEYNA ZAHVA PUTRI ANDRIYAN",
-    ttl: "",
+    ttl: "Mojokerto, 28 Februari 2009",
     wali: "Isbandiah",
     foto: "aset/siswa-xiidkv3/Keyna.jpg",
     jabatan: "Siswa",
@@ -267,7 +267,7 @@ const DATA_SISWA = [
     nisn: "0097040384",
     jk: "P",
     nama: "LINGGAR KAISTAVANI DENIANTI",
-    ttl: "",
+    ttl: "Sidoarjo, 24 April 2009",
     wali: "Iput Lidia",
     foto: "aset/siswa-xiidkv3/Linggar.jpg",
     jabatan: "Siswa",
@@ -287,7 +287,7 @@ const DATA_SISWA = [
     nisn: "0083721444",
     jk: "P",
     nama: "MAFATICHATUS SAFINATUL JAMILAH",
-    ttl: "",
+    ttl: "Sidoarjo, 20 Oktober 2008",
     wali: "Choirun Nisah",
     foto: "aset/siswa-xiidkv3/Mafatichatus.jpg",
     jabatan: "Siswa",
@@ -298,7 +298,7 @@ const DATA_SISWA = [
     wa_wali: "62895405942435",
     pkl_nama: "Sensatype",
     pkl_alamat: "Jl. RA Basuni 55Z, Sooko, Kab. Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/vgm7eET4Ya55iGHR9"
 },
 
 {
@@ -307,7 +307,7 @@ const DATA_SISWA = [
     nisn: "0098956451",
     jk: "P",
     nama: "NABILA PUTRI ANGGRAINI",
-    ttl: "",
+    ttl: "Mojokerto, 1 November 2009",
     wali: "Reni Zaniarti",
     foto: "aset/siswa-xiidkv3/Nabila.png",
     jabatan: "Siswa",
@@ -327,18 +327,18 @@ const DATA_SISWA = [
     nisn: "3083663389",
     jk: "P",
     nama: "NABILLA FAKHRA DHIVA",
-    ttl: "",
+    ttl: "Mojokerto, 9 Juni 2008",
     wali: "Seftiva",
-    foto: "aset/siswa-xiidkv3/Nabilla.jfif",
+    foto: "aset/siswa-xiidkv3/Nabilla.jpeg",
     jabatan: "Siswa",
-    ig: "-",
-    tiktok: "-",
-    linkedin: "-",
+    ig: "https://instagram.com/elalabilaa",
+    tiktok: "https://vm.tiktok.com/ZS9hLGw3Ph1Va-x8YNA/",
+    linkedin: "https://id.linkedin.com/in/nabilla-dhiva-2ba138426",
     wa_siswa: "6285123893263",
     wa_wali: "6285806477390",
     pkl_nama: "Yayasan Permata",
     pkl_alamat: "Jl. Tropodo No. 847 A Meri Magersari Mergelo Kec. Magersari Kota Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/azAcgndV5MsigxyHA"
 },
 
 {
@@ -347,18 +347,18 @@ const DATA_SISWA = [
     nisn: "0088172965",
     jk: "P",
     nama: "NAJAH SYARIFAH",
-    ttl: "",
+    ttl: "Mojokerto, 26 Juni 2008",
     wali: "Mulyati",
     foto: "aset/siswa-xiidkv3/Najah.jpg",
     jabatan: "Siswa",
     ig: "https://www.instagram.com/rivanajj__?igsh=MTB4aWMwcnlkdXc1cg=",
     tiktok: "https://www.tiktok.com/@njjsyrifa?_r=1&_t=ZS-98B5e4fIfA2",
-    linkedin: "-",
+    linkedin: "https://www.linkedin.com/in/najah-syarifah-36923a423?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     wa_siswa: "6285895027585",
     wa_wali: "6285785708961",
     pkl_nama: "JDM",
     pkl_alamat: "Ds. Sidogede Perning Kec. Jetis Kab. Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/vsKh4md3zahkqW5E9"
 },
 
 {
@@ -367,7 +367,7 @@ const DATA_SISWA = [
     nisn: "0092698638",
     jk: "P",
     nama: "NASYWAA DZAKIYYAH ZULFAA",
-    ttl: "",
+    ttl: "Mojokerto, 15 April 2009",
     wali: "EKA ANISA",
     foto: "aset/siswa-xiidkv3/Nasywaa.jpg",
     jabatan: "Siswa",
@@ -378,7 +378,7 @@ const DATA_SISWA = [
     wa_wali: "6285735772412",
     pkl_nama: "Dee Print",
     pkl_alamat: "Jl. Raya Meri No.328, Mergelo, Meri, Kec. Magersari, Kota Mojokerto, Jawa Timur 61315",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/SpCdbwSaYgCYXbXE6"
 },
 {
     no: 21,
@@ -386,7 +386,7 @@ const DATA_SISWA = [
     nisn: "3083121136",
     jk: "P",
     nama: "NAYLA RAMADANI",
-    ttl: "",
+    ttl: "Sidoarjo, 5 September 2008",
     wali: "M.SAIFUL AZIS",
     foto: "aset/siswa-xiidkv3/Nayla.jpg",
     jabatan: "Siswa",
@@ -406,7 +406,7 @@ const DATA_SISWA = [
     nisn: "0083657874",
     jk: "P",
     nama: "NEYZA TITANIA NAZALA SALSYABILA",
-    ttl: "",
+    ttl: "Mojokerto, 3 Mei 2008",
     wali: "IVA VAURISKA",
     foto: "aset/siswa-xiidkv3/Neyza.jpg",
     jabatan: "Siswa",
@@ -437,7 +437,7 @@ const DATA_SISWA = [
     wa_wali: "6285808435804",
     pkl_nama: "Rumah Kemasan",
     pkl_alamat: "Gedung Rumah Besar Kemasan, Amandipa Garden No.B1 - B3, Bedok, Mlaten, Kec. Puri, Kabupaten Mojokerto, Jawa Timur 61363",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/iXVDUQHeU43wCwMz5"
 },
 
 {
@@ -446,7 +446,7 @@ const DATA_SISWA = [
     nisn: "0091805669",
     jk: "P",
     nama: "PUTRI VELLISYA MARGARETHA",
-    ttl: "",
+    ttl: "Sidoarjo, 14 Maret 2009",
     wali: "Eniwati",
     foto: "aset/siswa-xiidkv3/Putri.jpg",
     jabatan: "Siswa",
@@ -466,7 +466,7 @@ const DATA_SISWA = [
     nisn: "0085673512",
     jk: "L",
     nama: "RANDY FEBRIYAND LASMONO PUTRO",
-    ttl: "",
+    ttl: "Mojokerto, 27 Februari 2008",
     wali: "JEMI LASMONO",
     foto: "aset/siswa-xiidkv3/Randy.jpg",
     jabatan: "Ketua Kelas",
@@ -477,7 +477,7 @@ const DATA_SISWA = [
     wa_wali: "6285852025932",
     pkl_nama: "Sensatype",
     pkl_alamat: "Jl. RA Basuni 55Z, Sooko, Kab. Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/gAhKKqYDQq5tWrT1A"
 },
 
 {
@@ -486,7 +486,7 @@ const DATA_SISWA = [
     nisn: "0091322065",
     jk: "P",
     nama: "RESKI PUTRI NINGTYAS",
-    ttl: "",
+    ttl: "Mojokerto, 25 Januari 2009",
     wali: "Yuanita Suwanti",
     foto: "aset/siswa-xiidkv3/Reski.jpg",
     jabatan: "Siswa",
@@ -497,7 +497,7 @@ const DATA_SISWA = [
     wa_wali: "62895321761580",
     pkl_nama: "Yayasan Permata",
     pkl_alamat: "Jl. Tropodo No. 847 A Meri Magersari Mergelo Kec. Magersari Kota Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/6VWaDzSR6rKznfGG6"
 },
 
 {
@@ -506,7 +506,7 @@ const DATA_SISWA = [
     nisn: "0082699590",
     jk: "P",
     nama: "REVICA LEYRIA RAMADHANI",
-    ttl: "",
+    ttl: "Sidoarjo, 9 September 2008",
     wali: "LAILI USMANIYAH",
     foto: "aset/siswa-xiidkv3/Revica.jpg",
     jabatan: "Siswa",
@@ -517,7 +517,7 @@ const DATA_SISWA = [
     wa_wali: "6285855240450",
     pkl_nama: "Rumah Kemasan",
     pkl_alamat: "Gedung Rumah Besar Kemasan, Amandipa Garden No.B1 - B3, Bedok, Mlaten, Kec. Puri, Kabupaten Mojokerto, Jawa Timur 61363",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/3BpX1JcVcSbJf7667"
 },
 
 {
@@ -526,18 +526,18 @@ const DATA_SISWA = [
     nisn: "0091109197",
     jk: "P",
     nama: "RIZKA ANANDA MARTCELLINA",
-    ttl: "",
+    ttl: "Sidoarjo, 12 Maret 2009",
     wali: "NIKE",
     foto: "aset/siswa-xiidkv3/Rizka.jpg",
     jabatan: "Siswa",
-    ig: "-",
-    tiktok: "-",
+    ig: "https://www.instagram.com/rskamrtc/",
+    tiktok: "https://www.tiktok.com/search?q=rskamrtc&t=1785464484463",
     linkedin: "-",
     wa_siswa: "6285850003863",
     wa_wali: "6285646444389",
     pkl_nama: "Romeo Printing",
     pkl_alamat: "Jl. Raya Ijen No. 95 Kota Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/iL8uz5nUjzt4aHVh8"
 },
 {
     no: 29,
@@ -545,7 +545,7 @@ const DATA_SISWA = [
     nisn: "0094997178",
     jk: "P",
     nama: "SEPTIANSA MOZA RAMADHANA",
-    ttl: "",
+    ttl: "Sidoarjo, 8 September 2009",
     wali: "Jamianah",
     foto: "aset/siswa-xiidkv3/Septiansa.jpg",
     jabatan: "Siswa",
@@ -556,7 +556,7 @@ const DATA_SISWA = [
     wa_wali: "6285815193117",
     pkl_nama: "Romeo Printing",
     pkl_alamat: "Jl. Raya Ijen No. 95 Kota Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/dyAbEn6YBTBRACup6"
 },
 
 {
@@ -565,18 +565,18 @@ const DATA_SISWA = [
     nisn: "0087605960",
     jk: "P",
     nama: "SHILVIA SUCI RAMADHANI PUJA",
-    ttl: "",
+    ttl: "Sidoarjo, 23 September 2008",
     wali: "Hartutik",
     foto: "aset/siswa-xiidkv3/Shilvia.png",
     jabatan: "Siswa",
-    ig: "-",
-    tiktok: "-",
-    linkedin: "-",
+    ig: "https://www.instagram.com/0xxaell?igsh=em9qMDJnMDF5aW9l",
+    tiktok: "https://tiktok.com/@0xxaell",
+    linkedin: "https://www.linkedin.com/in/shilvia-suci-ramadhani-puja-03947a424?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     wa_siswa: "6285749479358",
     wa_wali: "6288805805235",
     pkl_nama: "Savana Mediatama",
     pkl_alamat: "Perum Krian Indah Regency Blok B.9 No 15 Kemasan, Kec. Krian Kab. Sidoarjo",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/VTRgYcziNHeYnZFs9"
 },
 
 {
@@ -585,7 +585,7 @@ const DATA_SISWA = [
     nisn: "0097415017",
     jk: "P",
     nama: "TANIA MALIKA AZZAHRO",
-    ttl: "",
+    ttl: "Mojokerto, 1 Maret 2009",
     wali: "Linda Novita",
     foto: "aset/siswa-xiidkv3/Tania.jpg",
     jabatan: "Siswa",
@@ -596,7 +596,7 @@ const DATA_SISWA = [
     wa_wali: "6281546596887",
     pkl_nama: "Yayasan Permata",
     pkl_alamat: "Jl. Tropodo No. 847 A Meri Magersari Mergelo Kec. Magersari Kota Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/A32jR646pHQhdWa17"
 },
 
 {
@@ -605,7 +605,7 @@ const DATA_SISWA = [
     nisn: "0081228723",
     jk: "L",
     nama: "VANES ANDREYONO",
-    ttl: "",
+    ttl: "Mojokerto, 21 Juli 2008",
     wali: "MANIS RATNASARI",
     foto: "aset/siswa-xiidkv3/Vanes.jpg",
     jabatan: "Wakil Ketua Kelas",
@@ -625,13 +625,13 @@ const DATA_SISWA = [
     nisn: "0092997221",
     jk: "P",
     nama: "VANIA NESHA GHAISANI",
-    ttl: "",
+    ttl: "Gresik, 24 Februari 2009",
     wali: "Wiwit Agustina",
     foto: "aset/siswa-xiidkv3/Vania.jpg",
     jabatan: "Sekretaris 1",
     ig: "https://www.instagram.com/flwrshaa.gallery?igsh=YmdudW5iZWFjYnpx",
     tiktok: "https://www.tiktok.com/@vanianeshaghaisan?_r=1&_d=dh0gh9amge2",
-    linkedin: "-",
+    linkedin: "https://www.linkedin.com/in/vania-nesha-ghaisani-a77650424?utm_source=share_via&utm_content=profile&utm_medium=member_android",
     wa_siswa: "6285748061405",
     wa_wali: "6289677651720",
     pkl_nama: "Pandawa Printing",
@@ -656,7 +656,7 @@ const DATA_SISWA = [
     wa_wali: "6285712053912",
     pkl_nama: "Romeo Printing",
     pkl_alamat: "Jl. Raya Ijen No. 95 Kota Mojokerto",
-    maps_rumah: "-"
+    maps_rumah: "https://maps.app.goo.gl/W2KgjgxxKU2HdKPn7"
 },
 
 {
@@ -665,7 +665,7 @@ const DATA_SISWA = [
     nisn: "0087958322",
     jk: "L",
     nama: "ZIDAN SYIHABUDDIN BISARONI",
-    ttl: "",
+    ttl: "Mojokerto, 16 Oktober 2008",
     wali: "M. Saroni",
     foto: "aset/siswa-xiidkv3/Zidan.jpg",
     jabatan: "Siswa",
@@ -678,7 +678,6 @@ const DATA_SISWA = [
     pkl_alamat: "Jl. RA Basuni 55Z, Sooko, Kab. Mojokerto",
     maps_rumah: "https://maps.app.goo.gl/oJDG45ENHxgMhpVdA?g_"
 }
-   
 ];
 
 // DATA MASTER GURU & MANAJEMEN
@@ -767,7 +766,7 @@ function renderSiswa() {
         kartu.setAttribute("onclick", clickAction);
 
         kartu.innerHTML = `
-            <img src="${siswa.foto}" alt="Foto ${siswa.nama}" class="foto-siswa-kartu" onerror="this.onerror=null; this.src='aset/logo-sekolah.png'">
+            <img src="${siswa.foto}" alt="Foto ${siswa.nama}" class="foto-siswa-kartu" onerror="this.onerror=null; this.src='aset/gambar/logo-sekolah.png'">
             <h3 class="nama-siswa-kartu">${siswa.nama}</h3>
             <span class="status-siswa-kartu ${extraClass}">${roleLabel}</span>
             <div class="detail-siswa-kartu">
@@ -832,30 +831,39 @@ function buatJadwalPiket() {
 }
 
 // 4. RENDER TABEL WALI MURID
-function renderWaliMuridTable() {
+function renderWaliMuridTable(data = DATA_SISWA) {
     const tbody = document.getElementById("body-tabel-wali");
+    if (!tbody) return;
+    
     tbody.innerHTML = "";
 
-    DATA_SISWA.forEach((siswa, index) => {
+    data.forEach((siswa, index) => {
         const row = document.createElement("tr");
         
+        // Handling TTL jika data kosong atau berisi "-"
+        let displayTTL = (siswa.ttl && siswa.ttl !== "-") 
+            ? siswa.ttl 
+            : `<span style="color: #94a3b8; font-style: italic; font-size: 12px;">-</span>`;
+
+        // Tombol WA Siswa
         let btnSiswaWA = (siswa.wa_siswa && siswa.wa_siswa !== "-") 
-            ? `<a href="https://wa.me/${siswa.wa_siswa}" target="_blank" style="color: #25d366; font-weight: bold; text-decoration: none;">💬 WA Siswa</a>`
+            ? `<a href="https://wa.me/${siswa.wa_siswa}" target="_blank" style="color: #25d366; font-weight: bold; text-decoration: none;"><i class="fa-regular fa-comment-dots"></i> WA Siswa</a>`
             : `<span style="color: #94a3b8; font-style: italic; font-size: 11px;">Kosong</span>`;
 
+        // Tombol WA Wali
         let btnWaliWA = (siswa.wa_wali && siswa.wa_wali !== "-") 
-            ? `<a href="https://wa.me/${siswa.wa_wali}" target="_blank" style="color: #0284c7; font-weight: bold; text-decoration: none;">💬 WA Wali</a>`
+            ? `<a href="https://wa.me/${siswa.wa_wali}" target="_blank" style="color: #0284c7; font-weight: bold; text-decoration: none;"><i class="fa-regular fa-comment-dots"></i> WA Wali</a>`
             : `<span style="color: #94a3b8; font-style: italic; font-size: 11px;">Kosong</span>`;
 
         // Tombol MAP Rumah Wali Murid
         let btnMapRumah = (siswa.maps_rumah && siswa.maps_rumah !== "-")
-            ? `<a href="${siswa.maps_rumah}" target="_blank" class="btn-map-rumah"><i class="fa-solid fa-location-dot"></i> Map</a>`
+            ? `<a href="${siswa.maps_rumah}" target="_blank" class="btn-map-rumah" style="color: #7e22ce; font-weight: bold; text-decoration: none;"><i class="fa-solid fa-location-dot"></i> Map</a>`
             : `<span class="kosong-tag">-</span>`;
 
         row.innerHTML = `
-            <td>${index + 1}</td>
+            <td align="center">${index + 1}</td>
             <td><strong>${siswa.nama}</strong></td>
-            <td>${siswa.ttl || '-'}</td>
+            <td>${displayTTL}</td>
             <td align="center">${btnSiswaWA}</td>
             <td>${siswa.wali}</td>
             <td align="center">${btnWaliWA}</td>
@@ -1011,7 +1019,7 @@ function bukaModalDetail(nama, nis, nisn, jk, wali, foto, jabatan, ig, pklNama, 
     
     const modalFoto = document.getElementById("modalFoto");
     modalFoto.src = foto;
-    modalFoto.onerror = function() { this.onerror = null; this.src = 'aset/logo-sekolah.png'; };
+    modalFoto.onerror = function() { this.onerror = null; this.src = 'aset/gambar/logo-sekolah.png'; };
 
     const badgeRole = document.getElementById("modalRole");
     const roleText = jabatan || "Siswa";
