@@ -802,32 +802,87 @@ function renderGuru() {
     });
 }
 
-// 3. JADWAL PIKET HARIAN
+// 3. JADWAL PIKET KAIZEN (HOUSEKEEPING BERBASIS AREA + KARTU PERATURAN)
 function buatJadwalPiket() {
     const container = document.getElementById("container-piket");
     container.innerHTML = "";
 
-    const HARI = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat"];
-    const JUMLAH_PER_HARI = 7;
+    const AREA_PIKET = [
+        {
+            namaArea: "Area 1: Jendela Kaca & Pintu Dalam Kelas",
+            tugas: "Membersihkan kaca jendela dalam, kusen, & pintu kelas"
+        },
+        {
+            namaArea: "Area 2: Jendela Kaca & Pintu Luar Kelas",
+            tugas: "Membersihkan kaca jendela luar, teralis, & pintu luar"
+        },
+        {
+            namaArea: "Area 3: Meja Guru, Meja Siswa & Papan Tulis",
+            tugas: "Merapikan meja/kursi, menghapus papan tulis, & area depan"
+        },
+        {
+            namaArea: "Area 4: Lantai Luar Teras, Taman & Halaman",
+            tugas: "Menyapu teras koridor, merapikan taman, & selokan depan"
+        },
+        {
+            namaArea: "Area 5: Lantai Dalam Kelas & Tempat Sampah",
+            tugas: "Menyapu, mengepel lantai kelas, & mengosongkan tempat sampah"
+        }
+    ];
 
-    HARI.forEach((hari, index) => {
-        const indexMulai = index * JUMLAH_PER_HARI;
-        const timPiket = DATA_SISWA.slice(indexMulai, indexMulai + JUMLAH_PER_HARI);
+    const JUMLAH_PER_AREA = 7;
 
-        const cardHari = document.createElement("div");
-        cardHari.className = "piket-hari";
+    // Render 5 Kartu Area
+    AREA_PIKET.forEach((area, index) => {
+        const indexMulai = index * JUMLAH_PER_AREA;
+        const timPiket = DATA_SISWA.slice(indexMulai, indexMulai + JUMLAH_PER_AREA);
+
+        const cardArea = document.createElement("div");
+        cardArea.className = "piket-hari";
 
         let htmlSiswa = "";
         timPiket.forEach((siswa, idxNo) => {
-            htmlSiswa += `<li><span class="piket-no">${idxNo + 1}</span><span>${siswa.nama}</span></li>`;
+            const badgeKoord = (idxNo === 0)
+                ? `<span style="background:#ffb300; color:#1e293b; font-size:9px; font-weight:800; padding:2px 6px; border-radius:4px; margin-left:auto;">KOORD</span>`
+                : "";
+            htmlSiswa += `<li><span class="piket-no">${idxNo + 1}</span><span>${siswa.nama}</span>${badgeKoord}</li>`;
         });
 
-        cardHari.innerHTML = `
-            <div class="hari-header">${hari}</div>
+        cardArea.innerHTML = `
+            <div class="hari-header" style="font-size: 14px; line-height: 1.3;">
+                ${area.namaArea}
+                <div style="font-size: 11px; font-weight: 400; color: #fde68a; margin-top: 4px;">
+                    ${area.tugas}
+                </div>
+            </div>
             <ul class="piket-list">${htmlSiswa}</ul>
         `;
-        container.appendChild(cardHari);
+        container.appendChild(cardArea);
     });
+
+    // Render Kartu ke-6: PERATURAN PIKET KAIZEN (Mengisi area kosong setelah Area 5)
+    const cardPeraturan = document.createElement("div");
+    cardPeraturan.className = "piket-hari";
+    cardPeraturan.style.backgroundColor = "#fffbeb";
+    cardPeraturan.style.border = "1px solid #fcd34d";
+    cardPeraturan.style.gridColumn = "span 2"; // Melebar mengisi ruang kosong di baris bawah
+
+    cardPeraturan.innerHTML = `
+        <div class="hari-header" style="background-color: #b45309; font-size: 15px;">
+            📌 Peraturan Piket Kaizen (Housekeeping)
+            <div style="font-size: 11px; font-weight: 400; color: #fef3c7; margin-top: 3px;">
+                Standar Operasional Kebersihan Kelas XII DKV 3
+            </div>
+        </div>
+        <ol style="padding: 16px 22px 16px 34px; font-size: 13px; color: #451a03; line-height: 1.65; margin: 0;">
+            <li style="margin-bottom: 6px;">Siswa urutan pertama (<strong>KOORD</strong>) bertindak sebagai koordinator kelompok area.</li>
+            <li style="margin-bottom: 6px;">Piket dikerjakan sesuai pembagian zonasi area kerja masing-masing.</li>
+            <li style="margin-bottom: 6px;">Piket dikerjakan <strong>setiap hari serentak</strong> menjelang kegiatan belajar (awal pembelajaran), menjelang istirahat, dan menjelang pulang.</li>
+            <li style="margin-bottom: 6px;">Wajib menjaga kebersihan setiap saat; jika ada sampah atau kotoran segera bertindak. Area piket kelas digilir setiap <strong>satu minggu / satu bulan</strong>.</li>
+            <li>Setiap kelompok wajib membawa/menyiapkan kain lap, kemoceng, atau alat kebersihan sesuai area kerjanya.</li>
+        </ol>
+    `;
+    container.appendChild(cardPeraturan);
 }
 
 // 4. RENDER TABEL WALI MURID
