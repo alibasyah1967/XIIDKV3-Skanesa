@@ -1,13 +1,30 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Susunan Organisasi & Panduan XII DKV 3</title>
     <link rel="stylesheet" href="style.css">
     <!-- Font Awesome untuk Ikon Media Sosial -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Penyesuaian agar 5 tombol menu tetap sejajar rapi dalam 1 baris */
+        .navigation-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            align-items: center;
+        }
+        .tab-btn {
+            padding: 10px 14px !important;
+            font-size: 13.5px !important;
+            white-space: nowrap;
+        }
+        /* Pastikan dropdown ke-5 tampil rapi */
+        .dropdown-content.show {
+            display: block !important;
+        }
+    </style>
 </head>
 
 <body>
@@ -76,11 +93,11 @@
                 
                 <!-- DROPDOWN INFORMASI AKADEMIK & PKL -->
                 <div class="dropdown">
-                    <button class="tab-btn dropdown-toggle" onclick="toggleDropdown(event)">
+                    <button class="tab-btn dropdown-toggle" onclick="bukaTutupDropdown('myDropdown', event)">
                         Informasi Akademik & PKL ▾
                     </button>
                     <div class="dropdown-content" id="myDropdown">
-                        <a href="#" onclick="pilihMenuDropdown('piket', event)">Jadwal Piket</a>
+                        <a href="#" onclick="pilihMenuDropdown('piket', event)">Jadwal Piket Kaizen</a>
                         <a href="#" onclick="pilihMenuDropdown('pelajaran', event)">Jadwal Pelajaran</a>
                         <a href="#" onclick="pilihMenuDropdown('pkl-pembimbing', event)">Kelompok PKL & Pembimbing</a>
                         <a href="#" onclick="pilihMenuDropdown('Pengumuman', event)">Link Pengumuman</a>
@@ -88,6 +105,18 @@
                 </div>
                 
                 <button class="tab-btn" onclick="gantiTab('wali', event)">Daftar Wali Murid 🔒</button>
+
+                <!-- MENU KE-5: KELAS AJAR LAIN -->
+                <div class="dropdown">
+                    <button class="tab-btn dropdown-toggle" onclick="bukaTutupDropdown('dropdownKelasLain', event)">
+                        Kelas Ajar Lain ▾
+                    </button>
+                    <div class="dropdown-content" id="dropdownKelasLain">
+                        <a href="https://LINK-KELAS-XII-DKV-1.com" target="_blank">Kelas XII DKV 1 ↗</a>
+                        <a href="https://LINK-KELAS-XII-DKV-2.com" target="_blank">Kelas XII DKV 2 ↗</a>
+                        <a href="https://LINK-PORTAL-MAPEL-PKK.com" target="_blank">Portal Mapel PKK & DKV ↗</a>
+                    </div>
+                </div>
             </div>
 
             <div class="search-container">
@@ -98,23 +127,20 @@
         <!-- TAB 1: DAFTAR SISWA -->
         <section id="tab-siswa" class="konten-section">
             <!-- TOMBOL UNDUH EXCEL SISWA -->
-        <div class="action-bar">
-            <button class="btn-excel" onclick="unduhDataExcel()">
-                <i class="fa-solid fa-download"></i> Unduh Data Siswa (Excel)
-            </button>
-        </div>
+            <div class="action-bar">
+                <button class="btn-excel" onclick="unduhDataExcel()">
+                    <i class="fa-solid fa-download"></i> Unduh Data Siswa (Excel)
+                </button>
+            </div>
             <h2 class="section-title">👥 Daftar Siswa & Pengurus Kelas</h2>
             <div id="container-siswa" class="grid-container">
                 <!-- Diisi otomatis oleh JavaScript -->
             </div>
         </section>
 
- 
-
         <!-- TAB 2: DAFTAR GURU / MANAJEMEN -->
-
         <section id="tab-guru" class="konten-section sembunyi">
-        <!-- Kontainer Visi Misi Sekolah -->
+            <!-- Kontainer Visi Misi Sekolah -->
             <div class="visi-misi-container">
                 <h2 class="sekolah-title">Visi & Misi SMKN 1 Mojokerto</h2>
     
@@ -333,6 +359,7 @@
                         <li>• AURA MEGA NUR SARI - XII DKV 2</li>
                     </ul>
                 </div>
+
                 <!-- Kelompok 3 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
@@ -347,6 +374,7 @@
                         <li>• ZIDAN SYIHABUDDIN BISARONI</li>
                     </ul>
                 </div>
+
                 <!-- Kelompok 4 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
@@ -361,6 +389,7 @@
                         <li>• TANIA MALIKA AZZAHRO</li>
                     </ul>
                 </div>
+
                 <!-- Kelompok 5 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
@@ -375,6 +404,7 @@
                         <li>• CARISSA DWI ARIYANTI - XII DKV 1</li>
                     </ul>
                 </div>
+
                 <!-- Kelompok 6 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
@@ -388,6 +418,7 @@
                         <li>• NASYWAA DZAKIYYAH ZULFAA</li>
                     </ul>
                 </div>
+
                 <!-- Kelompok 7 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
@@ -401,6 +432,7 @@
                         <li>• EMILY APRILIANA KARTIKA AYU</li>
                     </ul>
                 </div>
+
                 <!-- Kelompok 8 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
@@ -414,10 +446,8 @@
                         <li>• LINGGAR KAISTAVANI DENIANTI</li>
                     </ul>
                 </div>
- 
 
- 
-               <!-- Kelompok 9 -->
+                <!-- Kelompok 9 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Rumah Kemasan</h3>
@@ -430,7 +460,8 @@
                         <li>• REVICA LEYRIA RAMADHANI</li>
                     </ul>
                 </div>
-              <!-- Kelompok 10 -->
+
+                <!-- Kelompok 10 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Leo Printing</h3>
@@ -444,9 +475,7 @@
                     </ul>
                 </div>
 
-
-
-              <!-- Kelompok 11 -->
+                <!-- Kelompok 11 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Savana Mediatama</h3>
@@ -472,7 +501,7 @@
                     </ul>
                 </div>
 
-               <!-- Kelompok 13 -->
+                <!-- Kelompok 13 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Sinar Sulung Paperpen</h3>
@@ -497,7 +526,7 @@
                     </ul>
                 </div>
 
-              <!-- Kelompok 14 -->
+                <!-- Kelompok 15 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Colis Print</h3>
@@ -511,7 +540,7 @@
                     </ul>
                 </div>
 
-                <!-- Kelompok 15 -->
+                <!-- Kelompok 16 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Diskominfo Kabupaten</h3>
@@ -527,7 +556,7 @@
                     </ul>
                 </div>
 
-                <!-- Kelompok 16 -->
+                <!-- Kelompok 17 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Radar Mojokerto</h3>
@@ -541,7 +570,7 @@
                     </ul>
                 </div>
 
-               <!-- Kelompok 17 -->
+                <!-- Kelompok 18 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Ahsana Regency</h3>
@@ -554,7 +583,7 @@
                     </ul>
                 </div>
 
-               <!-- Kelompok 18 -->
+                <!-- Kelompok 19 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Casalamia Studio</h3>
@@ -567,7 +596,7 @@
                     </ul>
                 </div>
 
-              <!-- Kelompok 19 -->
+                <!-- Kelompok 20 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Dinas Pendidikan Kota Mojokerto</h3>
@@ -580,7 +609,7 @@
                     </ul>
                 </div>
 
-                <!-- Kelompok 20 -->
+                <!-- Kelompok 21 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Diskominfo Kota Mojokerto</h3>
@@ -597,7 +626,7 @@
                     </ul>
                 </div>
 
-              <!-- Kelompok 21 -->
+                <!-- Kelompok 22 -->
                 <div class="kartu-pkl">
                     <div class="pkl-header">
                         <h3>Energi Agro</h3>
@@ -609,8 +638,7 @@
                         <li>• FITRI ALIFIA RIFATUS SOLIKHAH - XII DKV 2</li>
                     </ul>
                 </div>
-
-
+            </div>
         </section>
 
         <!-- TAB 3: DAFTAR WALI MURID -->
@@ -688,7 +716,33 @@
     <footer class="footer-bottom">
         <p>&copy; 2026 XII DKV 3 - SMK Negeri 1 Mojokerto. All Rights Reserved.</p>
     </footer>
+
     <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
     <script src="script.js"></script>
+
+    <!-- SKRIP TAMBAHAN MANDIRI UNTUK MENU DROPDOWN KE-5 -->
+    <script>
+        function bukaTutupDropdown(idTarget, event) {
+            if (event) event.stopPropagation();
+            const semuaDropdown = document.querySelectorAll('.dropdown-content');
+            semuaDropdown.forEach(function(dd) {
+                if (dd.id !== idTarget) {
+                    dd.classList.remove('show');
+                }
+            });
+            const target = document.getElementById(idTarget);
+            if (target) {
+                target.classList.toggle('show');
+            }
+        }
+
+        window.addEventListener('click', function(event) {
+            if (!event.target.matches('.dropdown-toggle')) {
+                document.querySelectorAll('.dropdown-content').forEach(function(dd) {
+                    dd.classList.remove('show');
+                });
+            }
+        });
+    </script>
 </body>
 </html>
